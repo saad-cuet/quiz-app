@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  font-family: "Nunito", sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+.answer-btn {
+  @apply relative w-full text-left text-white font-bold text-lg rounded-2xl p-4 transition-all duration-150 active:scale-95 shadow-md;
+}
+
+.answer-btn:hover:not(:disabled) {
+  @apply brightness-110 scale-[1.02];
+}
+
+.answer-btn:disabled {
+  @apply cursor-not-allowed;
+}
